@@ -3,6 +3,11 @@
 * [🚀 **Version Pro (Python)** : H2C_Universal_Cockpit.py](./H2C_Universal_Cockpit.py) (Fonctions scientifiques complètes)
 * [🪟 **Version Windows (Builder)** : H2C_Windows_Builder.py](./H2C_Windows_Builder.py) (Génère un .exe autonome)
 
+* ### 📱 Download & Field Verification: Android H2C Ultimate app
+To independently verify the **97% empirical validation rate across 175 galaxies in the SPARC catalog** without dark matter halos, ad-hoc parameters, or mathematical patches (*rustines mathématiques*), researchers and astrophysics enthusiasts can download and run the mobile solver directly on Android devices:
+
+* **Official APK Release:** [**Download Android H2C Ultimate (V8.6-R) — High-Bulge Galaxy & SPARC 175 Solver**](https://mega.nz/file/nqoHyR4S#OpKHH1d5HSne12NeRlsBLjzVVxfrik2jNMEjfARt9K0)
+* **Key Capabilities:** Real-time computation of galactic rotation curves using the **"Fil d'Ariane" adaptive cursor**, specialized calibration for complex high-bulge galactic morphologies, and strict baryonic-elastic coupling ($C = 0.2$) without Cold Dark Matter (CDM) assumptions.
 > **💡 Comment générer l'exécutable Windows (.exe) :**
 >
 > 1. Téléchargez les deux fichiers ci-dessus (`H2C_Universal_Cockpit.py` et `H2C_Windows_Builder.py`).
