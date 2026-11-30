@@ -423,9 +423,9 @@ The statistical analysis conducted on the entire SPARC galaxy catalog indicates 
 * **Trend slope:** approximately $0.078$ (a nearly flat behavior, ruling out a radial-truncation artefact).
 * **Identified global scale factor:** $Z_0 \approx 8.76$, corresponding to a dimensionless effective coupling factor:
 
-  $$
-  S_{\text{gal}} = \frac{1}{Z_0} \approx 0.114
-  $$
+$$
+S_{\text{gal}}=\frac{1}{Z_0} \approx 0.114
+$$
 
 ---
 
@@ -620,7 +620,7 @@ $$
 and:
 
 $$
-\mathrm{CI}_{95\%} = [0.171844,\, 0.386952].
+\mathrm{CI}_{95\%} = [0.171844, 0.386952]
 $$
 
 The empirical model found is therefore approximately:
