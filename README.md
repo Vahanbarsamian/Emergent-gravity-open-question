@@ -29,7 +29,23 @@ Directly derived from these same fluid-elastic and vacuum-shear principles, the 
 * **Unified Mathematical Formulation:** Built without any ad-hoc parameters, free-fitting normalization coefficients, or mathematical patches (*rustines mathématiques*), the H2C framework derives galactic dynamics strictly from the interaction of visible baryonic matter with the elastic vacuum substratum.
 * **Android H2C Ultimate Mobile Application:** Designed for field deployment and rapid astrophysical verification, the mobile application integrates the "Fil d'Ariane" adaptive cursor solver to compute rotation curves directly on mobile devices, mastering complex high-bulge galactic morphologies where traditional baryonic models collapse.
 * **Unprecedented Benchmark Results:** Achieves a **97% empirical success rate across 175 galaxies in the SPARC catalog**, establishing H2C as the only cosmological model reaching this precision without dark matter or fudge factors.
+---
+### 1.2.1 Dynamique de Claquage et Lois d'Échelle du Milieu Élastique (Modèle Unifié)
 
+Au-delà de la validation numérique globale sur le catalogue SPARC, le solveur H2C repose désormais sur une **loi physique 100 % continue, sans aucune condition discrète (`if/else`)**, articulée autour des principes fondamentaux suivants :
+
+* **Le Scénario du Claquage (Tempo et Intensité) :** Sous l'effet des stimuli baryoniques, la matière se condense et s'emballe. Le temps d'accumulation avant la rupture (*temps avant claquage*) et l'intensité du stimulus initial dictent la morphologie : un emballement lent amasse un gradient massif et forme un **bulbe dense**, tandis qu'un choc brutal cède prématurément et **éjecte massivement le gaz vers la périphérie**.
+* **Régime Non-Dissipatif des Disques Gazeux ($\gamma_{\text{relax}} \to 0$) :** Dans les vastes disques externes dominés par le gaz neutre ($B/T \to 0$), le coefficient de relaxation s'annule naturellement. Le milieu élastique s'y comporte comme un fluide purement linéaire et non dissipatif, permettant à l'onde de se propager sans frottement pour stabiliser les vitesses périphériques (résolvant les casse-tête des naines gazeuses comme *DDO 154* ou *NGC 2915*).
+* **Échelle Géométrique Adaptative ($R_0$) :** L'échelle caractéristique du milieu n'est pas une constante figée, mais un rayon d'action topologiquement couplé à l'envergure globale de chaque galaxie :
+  $$R_0(\text{gal}) = 0.100 \times (R_{\text{max}})^{0.100}$$
+
+#### Formulation Analytique Unifiée
+La loi d'accélération continue du milieu élastique s'exprime par :
+
+$$\gamma_{\text{relax}}(B/T) = 0.18 \times \left( \frac{B/T}{B/T + 0.05} \right)$$
+$$\beta_{\text{gas}}(B/T) = 0.01 + 0.09 \times \left( \frac{B/T}{B/T + 0.05} \right)$$
+
+$$a_{\text{h2c}} = a_{\text{bar}} + \frac{V_{\text{pivot}}^2}{C_{\text{struct}} R_0(\text{gal})} \cdot \left(\frac{r}{R_0(\text{gal})}\right)^{-\beta_{\text{gas}}} \cdot \left(1 - e^{-v_{\text{bar}}/V_{\text{scale}}}\right) \cdot \frac{1}{1 + \alpha \frac{r}{R_0(\text{gal})}} \cdot \phi_{\text{dissip}}$$
 ### 1.3 Applied Astrodynamics: Orbital Jiu-Jitsu Planetary Defense
 * **Mechanism:** Rather than relying on brute-force kinetic impactors (e.g., DART-class missions), which risk fragmenting multi-billion-ton Near-Earth Objects (NEOs), H2C proposes non-diffracting conical electromagnetic laser pulses (**Bessel / Airy wave profiles**) emitted from a **lunar reference frame** powered by direct solar pumping.
 * **Spatial Toboggan Effect:** The non-dispersive conical wavefront sculpts a localized overpressure gradient in the elastic substratum ahead of the incoming NEO. The asteroid's own kinetic inertia engages this altered spatial slope, smoothly deflecting its trajectory away from Earth without explosive fragmentation.
