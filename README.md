@@ -46,6 +46,7 @@ $$\gamma_{\text{relax}}(B/T) = 0.18 \times \left( \frac{B/T}{B/T + 0.05} \right)
 $$\beta_{\text{gas}}(B/T) = 0.01 + 0.09 \times \left( \frac{B/T}{B/T + 0.05} \right)$$
 
 $$a_{\text{h2c}} = a_{\text{bar}} + \frac{V_{\text{pivot}}^2}{C_{\text{struct}} R_0(\text{gal})} \cdot \left(\frac{r}{R_0(\text{gal})}\right)^{-\beta_{\text{gas}}} \cdot \left(1 - e^{-v_{\text{bar}}/V_{\text{scale}}}\right) \cdot \frac{1}{1 + \alpha \frac{r}{R_0(\text{gal})}} \cdot \phi_{\text{dissip}}$$
+---
 ### 1.3 Applied Astrodynamics: Orbital Jiu-Jitsu Planetary Defense
 * **Mechanism:** Rather than relying on brute-force kinetic impactors (e.g., DART-class missions), which risk fragmenting multi-billion-ton Near-Earth Objects (NEOs), H2C proposes non-diffracting conical electromagnetic laser pulses (**Bessel / Airy wave profiles**) emitted from a **lunar reference frame** powered by direct solar pumping.
 * **Spatial Toboggan Effect:** The non-dispersive conical wavefront sculpts a localized overpressure gradient in the elastic substratum ahead of the incoming NEO. The asteroid's own kinetic inertia engages this altered spatial slope, smoothly deflecting its trajectory away from Earth without explosive fragmentation.
