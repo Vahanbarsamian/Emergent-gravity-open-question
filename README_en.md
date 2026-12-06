@@ -106,7 +106,7 @@ Barsamian, V. (2026). Emergent Gravity and Spacetime Geometry from a Phase Coher
 
 DOI
 
-🇫🇷 Version française | 🇬🇧 English
+[🇫🇷 Version française](Readme.md) | 🇬🇧 English
 
 Open Question & Theoretical Manuscript: Can Gravitational Geometry Emerge from a Quantum Structure?
 
