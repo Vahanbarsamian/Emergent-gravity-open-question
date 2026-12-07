@@ -119,6 +119,7 @@ La physique est unitaire : de la nanomembrane aux bras spiraux des galaxies, les
 
 #H2C #Cosmology #Physics #OpenScience #Python #FirstPrinciples #NonLinearity #Astrophysics #Research #VahanBarsamian #MoiseDaniel
 
+```python
 =============================================================================
 H2C UNIFIED COSMOLOGICAL SOLVER (v8.6-R)
 =============================================================================
@@ -130,7 +131,7 @@ Description: Unified solver modeling galactic rotation curves across the 175-gal
 
 License: Open-Source / MIT License
 ============================================================================
-    """ import numpy as np
+    import numpy as np
     import pandas as pd
     
     # Global nominal parameters of the H2C engine
