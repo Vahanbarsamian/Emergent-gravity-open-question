@@ -130,8 +130,7 @@ Description: Unified solver modeling galactic rotation curves across the 175-gal
              non-linear neutral hydrogen (H_I) booster law (F_boost).
 
 License: Open-Source / MIT License
-=============================================================================
-"""
+============================================================================
 
 import numpy as np
 import pandas as pd
