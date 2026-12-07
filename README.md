@@ -132,22 +132,22 @@ Description: Unified solver modeling galactic rotation curves across the 175-gal
 License: Open-Source / MIT License
 ============================================================================
 
-import numpy as np
-import pandas as pd
+  import numpy as np
+  import pandas as pd
 
-# Global nominal parameters of the H2C engine
-ALPHA_BASE = 1.85
-BETA_BASE = 0.42
-SEUIL_H_CRITIQUE = 0.40  # Critical threshold for non-linear activation
+  # Global nominal parameters of the H2C engine
+  ALPHA_BASE = 1.85
+  BETA_BASE = 0.42
+  SEUIL_H_CRITIQUE = 0.40  # Critical threshold for non-linear activation
 
-# Empirical coefficients extracted via inverse optimization (back-propagation)
-COEFF_A = 1.508
-COEFF_B = 0.798
-COEFF_C = 1.018
+  # Empirical coefficients extracted via inverse optimization (back-propagation)
+  COEFF_A = 1.508
+  COEFF_B = 0.798
+  COEFF_C = 1.018
 
 
-def compute_accuracy(v_obs, v_pred):
-  """Calculates the fidelity score (in %) between observed and predicted velocities."""
+  def compute_accuracy(v_obs, v_pred):
+  Calculates the fidelity score (in %) between observed and predicted velocities."""
   mape = np.mean(np.abs((v_obs - v_pred) / v_obs))
   return max(0.0, (1.0 - mape) * 100.0)
 
