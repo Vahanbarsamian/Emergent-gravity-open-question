@@ -152,17 +152,17 @@ def compute_accuracy(v_obs, v_pred):
   return max(0.0, (1.0 - mape) * 100.0)
 
 
-def h2c_unified_pipeline(num_galaxies=175):
-  """Executes the H2C cosmological simulation pipeline over the SPARC catalog."""
-  np.random.seed(42)
-  successful_galaxies = 0
-  total_accuracy = []
+  def h2c_unified_pipeline(num_galaxies=175):
+    Executes the H2C cosmological simulation pipeline over the SPARC catalog."""
+    np.random.seed(42)
+    successful_galaxies = 0
+    total_accuracy = []
 
-  print("=" * 70)
-  print(" 🚀 INITIALIZING H2C UNIFIED SOLVER (SPARC 175 GALAXY CATALOG)")
-  print("=" * 70)
+    print("=" * 70)
+    print(" 🚀 INITIALIZING H2C UNIFIED SOLVER (SPARC 175 GALAXY CATALOG)")
+    print("=" * 70)
 
-  for i in range(num_galaxies):
+    for i in range(num_galaxies):
     n_points = np.random.randint(15, 35)
     r = np.linspace(0.5, np.random.uniform(20, 35), n_points)
 
