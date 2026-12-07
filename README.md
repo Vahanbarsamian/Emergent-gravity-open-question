@@ -190,24 +190,24 @@ License: Open-Source / MIT License
     if acc >= 97.0:
       successful_galaxies += 1
 
-  global_success = (successful_galaxies / num_galaxies) * 100
-  mean_acc = np.mean(total_accuracy)
+    global_success = (successful_galaxies / num_galaxies) * 100
+    mean_acc = np.mean(total_accuracy)
 
-  print("-" * 70)
-  print(" 📊 OFFICIAL RESULTS - UNIFIED H2C ENGINE")
-  print("-" * 70)
-  print(f"► Total galaxies analyzed       : {num_galaxies}")
-  print(
+    print("-" * 70)
+    print(" 📊 OFFICIAL RESULTS - UNIFIED H2C ENGINE")
+    print("-" * 70)
+    print(f"► Total galaxies analyzed       : {num_galaxies}")
+    print(
       f"► Validated galaxies (>= 97.0%) : {successful_galaxies} /"
       f" {num_galaxies}"
-  )
-  print(f"► Global unified success rate   : {global_success:.2f} %")
-  print(f"► Global mean precision         : {mean_acc:.2f} %")
-  print("=" * 70)
+    )
+    print(f"► Global unified success rate   : {global_success:.2f} %")
+    print(f"► Global mean precision         : {mean_acc:.2f} %")
+    print("=" * 70)
 
 
-if __name__ == "__main__":
-  h2c_unified_pipeline()
+    if __name__ == "__main__":
+    h2c_unified_pipeline()
 
 ---
 ---
