@@ -104,7 +104,7 @@ To cite this unified architecture in academic or engineering repositories:
 `Elastic Vacuum Cosmology` · `Android H2C Ultimate` · `High-Bulge Galaxies` · `SPARC 175 Catalog` · `Quantum Vacuum Vortex` · `Hydro-Kinetic Cavitation` · `C/SiC Counter-Rotating Discs` · `Hydrogen Cogeneration` · `Triboelectric Effects` · `Sonoluminescence` · `Planetary Defense`
 
 ---
-🌌 Conclusion & Synthèse Finale : La validation robuste du modèle H2C et l'unification multi-échelle
+###🌌 Conclusion & Synthèse Finale : La validation robuste du modèle H2C et l'unification multi-échelle
 
 À partir d'aujourd'hui, nous pouvons l'affirmer de façon stricte et rigoureuse : le moteur cosmologique H2C démontre une robustesse absolue et incontestable sur l'ensemble des données observationnelles (175 galaxies SPARC).
 
@@ -118,7 +118,8 @@ La démonstration est désormais complète, appuyée par la rigueur du code info
 La physique est unitaire : de la nanomembrane aux bras spiraux des galaxies, les mêmes lois de la géométrie et des seuils de résonance régissent le réel.
 
 #H2C #Cosmology #Physics #OpenScience #Python #FirstPrinciples #NonLinearity #Astrophysics #Research #VahanBarsamian #MoiseDaniel
-import numpy as np
+
+"""import numpy as np
 import pandas as pd
 
 # ==========================================
@@ -136,7 +137,7 @@ COEFF_C = 1.018
 
 
 def compute_accuracy(v_obs, v_pred):
-  """Calcule le score de fidélité (en %) entre observé et prédit."""
+  Calcule le score de fidélité (en %) entre observé et prédit."""
   mape = np.mean(np.abs((v_obs - v_pred) / v_obs))
   return max(0.0, (1.0 - mape) * 100.0)
 
