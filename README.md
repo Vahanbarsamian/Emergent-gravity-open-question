@@ -130,7 +130,7 @@ Description: Unified solver modeling galactic rotation curves across the 175-gal
 
 License: Open-Source / MIT License
 ============================================================================
-'""
+'''
     import numpy as np
     import pandas as pd
     
