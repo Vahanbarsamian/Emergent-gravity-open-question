@@ -120,13 +120,13 @@ La physique est unitaire : de la nanomembrane aux bras spiraux des galaxies, les
 #H2C #Cosmology #Physics #OpenScience #Python #FirstPrinciples #NonLinearity #Astrophysics #Research #VahanBarsamian #MoiseDaniel
 
 """
-import numpy as np
-import pandas as pd
-
 # ==========================================
 # H2C UNIFIED COSMOLOGICAL SOLVER (v8.6-R)
 # Author: Vahan Barsamian
 # ==========================================
+
+import numpy as np
+import pandas as pd
 
 ALPHA_BASE = 1.85
 BETA_BASE = 0.42
