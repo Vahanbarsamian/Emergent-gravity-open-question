@@ -119,7 +119,8 @@ La physique est unitaire : de la nanomembrane aux bras spiraux des galaxies, les
 
 #H2C #Cosmology #Physics #OpenScience #Python #FirstPrinciples #NonLinearity #Astrophysics #Research #VahanBarsamian #MoiseDaniel
 
-"""import numpy as np
+"""
+import numpy as np
 import pandas as pd
 
 # ==========================================
